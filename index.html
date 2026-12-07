@@ -418,7 +418,7 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:
       <div class="hb-top">
         <div class="hb-left">
           <div class="hb-eyebrow">Total Followers</div>
-                    <div class="hb-number">22,026</div>
+                    <div class="hb-number" id="hbNumber">22,026</div>
           <div class="hb-sub">As of <span id="followersAsOf">Sep 30, 2026</span></div>
         </div>
         <div class="hb-stats">
@@ -483,6 +483,7 @@ const MONTHS = {
     engagements: [1, 0, 0, 1, 1, -1, 1, 1, 0, 3, 0, 3, 0, 552, 47, 461, 58, 107, 38, -94, 86, 25, 129, 57, 38, 18, 15, 13, 8, 264],
     followers: [6, 2, 5, 3, 7, 5, 4, 6, 2, 2, 0, 6, 3, 62, 5, 85, 11, 6, 5, 3, 12, 5, 29, 16, 8, 3, 5, 5, 5, 51],
     totalImp: 166173, totalEng: 1832, totalFol: 367,
+    totalFollowers: 22026, followersAsOf: "Sep 30, 2026",
     peakDay: "Sep 14", peakVal: "76,482",
     impTagClass: "neutral", impTagText: "📊 Cooling down",
     audience: {
@@ -506,6 +507,7 @@ const MONTHS = {
     engagements: [202, 99, 56, 21, 19, 11, 18, 12, 591, 723, 49, 52, 22, 24, 13, 7, 7, 5, 10, 185, 71, 1757, 471, 78, 90, 43, 26, 21, 16, 13, 16],
     followers: [21, 8, 9, 5, 8, 7, 4, 4, 90, 161, 10, 8, 3, 11, 9, 5, 8, 4, 6, 18, 14, 614, 130, 18, 9, 2, 11, 5, 6, 3, 13],
     totalImp: 392314, totalEng: 4728, totalFol: 1224,
+    totalFollowers: 21575, followersAsOf: "Jul 31, 2026",
     peakDay: "Jul 22", peakVal: "197,646",
     impTagClass: "amber", impTagText: "🔥 Viral month",
     audience: {
@@ -529,6 +531,7 @@ const MONTHS = {
     engagements: [65, 80, 55, 42, 159, 62, 121, 41, 32, 35, 28, 24, 23, 69, 27, 23, 21, 19, 15, 69, 33, 21, 19, 13, 11, 18, 165, 40, 22, 79, 30],
     followers: [10, 23, 10, 5, 17, 13, 15, 6, 10, 6, 7, 6, 8, 6, 4, 5, 0, 7, 8, 18, 9, 7, 4, 10, 8, 10, 20, 11, 3, 8, 4],
     totalImp: 64130, totalEng: 1461, totalFol: 278,
+    totalFollowers: null, followersAsOf: "Jan 31, 2026",
     peakDay: "Jan 5", peakVal: "5,424",
     impTagClass: "green", impTagText: "📈 Strong start",
     audience: {
@@ -552,6 +555,7 @@ const MONTHS = {
     engagements: [28, 79, 27, 94, 45, 18, 6, 19, 8, 9, 28, 23, 8, 6, 10, 10, 4, 9, 142, 67, 32, -108, 404, 274, 138, 292, 105, 602],
     followers: [6, 15, 5, 6, 7, 3, 9, 8, 2, 2, 5, 2, 2, 5, 4, 2, 4, 5, 9, 14, 6, 5, 79, 50, 24, 40, 17, 131],
     totalImp: 164856, totalEng: 2379, totalFol: 467,
+    totalFollowers: null, followersAsOf: "Feb 28, 2026",
     peakDay: "Feb 28", peakVal: "39,256",
     impTagClass: "amber", impTagText: "📈 Growing",
     audience: {
@@ -575,6 +579,7 @@ const MONTHS = {
     engagements: [197, 144, 548, 274, 105, 85, 875, 1020, 471, 248, 198, 546, 446, 543, 333, 187, 168, 99, 60, 63, 59, 38, 230, 100, 900, 844, 346, 549, 258, 274, 137],
     followers: [56, 36, 86, 48, 31, 19, 135, 187, 97, 44, 27, 174, 194, 129, 98, 51, 39, 27, 15, 24, 20, 17, 38, 20, 170, 156, 62, 89, 46, 56, 44],
     totalImp: 733999, totalEng: 10345, totalFol: 2235,
+    totalFollowers: null, followersAsOf: "Mar 31, 2026",
     peakDay: "Mar 8", peakVal: "69,005",
     impTagClass: "amber", impTagText: "🔥 Best month",
     audience: {
@@ -598,6 +603,7 @@ const MONTHS = {
     engagements: [131, 42, 129, 61, 40, 599, 407, 385, 266, 228, 107, 68, 137, 107, 134, 69, 103, 64, 64, 26, 40, 27, 104, 76, 67, 53, 34, 16, 27, 17],
     followers: [19, 13, 12, 13, 7, 77, 86, 91, 77, 48, 21, 23, 20, 28, 13, 38, 7, 9, 10, 4, 9, 7, 9, 12, 11, 14, 6, 10, 8, 2],
     totalImp: 240894, totalEng: 3628, totalFol: 704,
+    totalFollowers: null, followersAsOf: "Apr 30, 2026",
     peakDay: "Apr 8", peakVal: "32,710",
     impTagClass: "amber", impTagText: "🔥 Viral month",
     audience: {
@@ -621,6 +627,7 @@ const MONTHS = {
     engagements: [7, 10, 13, 7, 6, 5, 13, 6, 606, 297, 212, 124, 93, 140, 71, 32, 17, 127, 39, 409, 264, 364, 479, 170, 229, 203, 194, 137, 70, 39, 43],
     followers: [5, 5, 4, 7, 4, 6, 7, 3, 118, 62, 61, 24, 22, 22, 16, 12, 12, 21, 14, 95, 69, 42, 78, 52, 31, 53, 33, 30, 25, 14, 24],
     totalImp: 219773, totalEng: 4426, totalFol: 971,
+    totalFollowers: null, followersAsOf: "May 31, 2026",
     peakDay: "May 21", peakVal: "28,192",
     impTagClass: "amber", impTagText: "🔥 Viral month",
     audience: {
@@ -644,6 +651,7 @@ const MONTHS = {
     engagements: [36, 30, 26, 17, 15, 18, 19, 6, 9, 25, 48, 227, 102, 39, 203, 86, 471, 159, 55, 53, 46, 20, 24, 13, 16, 12, 14, 13, 9, 9],
     followers: [4, 8, 8, 5, 4, 4, 4, 5, 5, 19, 8, 13, 8, 4, 18, 9, 77, 25, 11, 16, 9, 5, 6, 4, 4, 5, 4, 6, 3, 3],
     totalImp: 77684, totalEng: 1820, totalFol: 304,
+    totalFollowers: 20538, followersAsOf: "Jun 30, 2026",
     peakDay: "Jun 17", peakVal: "18,379",
     impTagClass: "neutral", impTagText: "📊 Cooling down",
     audience: {
@@ -735,8 +743,8 @@ function switchMonth(val){
     set('mbPeak','—');set('mbPeakS','See monthly');
     set('impSub','All months combined — daily impressions');
     set('folSub','All months combined — follower growth');
-  const asOfAll=document.getElementById('followersAsOf');
-  if(asOfAll){const keys=Object.keys(MONTHS);const lastRange=MONTHS[keys[keys.length-1]].range;const parts=lastRange.split('–');asOfAll.textContent=parts.length>1?parts[1].trim():lastRange;}
+  const latestM=Object.values(MONTHS).reduce((a,b)=>Date.parse(b.followersAsOf)>Date.parse(a.followersAsOf)?b:a);const tfA=latestM.totalFollowers;
+  set('hbNumber',tfA!=null?tfA.toLocaleString():'—');set('kpiFolTag',tfA!=null?`Total: ${tfA.toLocaleString()}`:'Total: —');set('followersAsOf',tfA!=null?latestM.followersAsOf:'—');
     IC.data.labels=combLabels;IC.data.datasets[0].data=combImp;IC.update();
     FC.data.labels=combLabels;FC.data.datasets[0].data=combFol;FC.update();
     drawSparkline('spark1',combImp,'#6366F1','rgba(99,102,241,0.12)');
@@ -766,8 +774,8 @@ function switchMonth(val){
     set('mbPeak',d.peakDay);set('mbPeakS',`${d.peakVal} impressions`);
     set('impSub',`Post views — ${d.range}`);
     set('folSub',`New followers per day — ${d.label}`);
-  const asOf=document.getElementById('followersAsOf');
-  if(asOf){const parts=d.range.split('–');asOf.textContent=parts.length>1?parts[1].trim():d.range;}
+  const tfM=d.totalFollowers;
+  set('hbNumber',tfM!=null?tfM.toLocaleString():'—');set('kpiFolTag',tfM!=null?`Total: ${tfM.toLocaleString()}`:'Total: —');set('followersAsOf',tfM!=null?d.followersAsOf:'—');
     IC.data.labels=d.labels;IC.data.datasets[0].data=d.impressions;IC.update();
     FC.data.labels=d.labels;FC.data.datasets[0].data=d.followers;FC.update();
     drawSparkline('spark1',d.impressions,'#6366F1','rgba(99,102,241,0.12)');
